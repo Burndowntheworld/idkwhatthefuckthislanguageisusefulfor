@@ -1,0 +1,4 @@
+print("Hello, World!")
+print("Welcome to my programming language.")
+print("This is objectively useless.")
+print("But it works!")
