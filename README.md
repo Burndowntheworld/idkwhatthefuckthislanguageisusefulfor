@@ -154,7 +154,7 @@ There are two ways to run the interpreter: using Cargo or using a standalone exe
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Burndowntheworld/idkwhatthefuckthislanguageisusefulfor
 ```
 
 Navigate into the project directory:
