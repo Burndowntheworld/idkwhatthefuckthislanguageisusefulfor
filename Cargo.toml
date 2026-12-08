@@ -2,6 +2,12 @@
 name = "idkwhatthefuckthislanguageisusefulfor"
 version = "0.1.0"
 edition = "2024"
+description = "A tiny, deeply unserious programming language written in Rust."
+license = "MIT"
+repository = "https://github.com/Burndowntheworld/idkwhatthefuckthislanguageisusefulfor"
+readme = "README.md"
+keywords = ["programming-language", "interpreter", "rust", "esoteric"]
+categories = ["compilers"]
 
 [dependencies]
 base64 = "0.22"
